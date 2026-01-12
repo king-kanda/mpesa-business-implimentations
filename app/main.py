@@ -185,8 +185,8 @@ def main():
     # ========================================================================
     
     # Get these from Daraja Portal: https://developer.safaricom.co.ke/
-    CONSUMER_KEY = 'Kd1'
-    CONSUMER_SECRET = 'IsgPr'
+    CONSUMER_KEY = 'Kdok4PpcVNG4pf7aCwHdFe3X7lo07kXY5xsCE2xc0vgMXLV1'
+    CONSUMER_SECRET = 'IsghzotYBLu8tbVsy3Zp7rXGMFajIg9hETS3lBcaqt4KGyAf2DU5IKxAu3OFF7Pr'
     
     # Business Shortcode (Paybill or Till Number)
     BUSINESS_SHORTCODE = '174379'  # Sandbox shortcode
